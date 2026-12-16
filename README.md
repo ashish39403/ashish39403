@@ -1,44 +1,24 @@
-## Hi, I'm Ashish 👋
+## Hey, I'm Ashish 👋
 
-I'm a Computer Science undergraduate with a specialization in Artificial Intelligence, interested in Generative AI and Backend Engineering.
+CSE (AI) undergraduate passionate about Generative AI and Backend Engineering.
 
-I enjoy building AI-powered applications, scalable backend systems, and solving real-world problems through technology.
+I build AI agents, RAG systems, backend APIs, and end-to-end applications.
 
-### Technical Skills
+### Tech Stack
 
-- **Languages:** Python, SQL
-- **Backend:** FastAPI, Django, REST APIs 
-- **Generative AI:** LangChain, LangGraph, Pydantic AI, RAG , Langsmith 
+- **Backend:** Python, FastAPI, Django, REST APIs
+- **AI:** LangChain, LangGraph, Pydantic AI, RAG, LangSmith
 - **Databases:** PostgreSQL, Neon, Pinecone, Qdrant
-- **DevOps:** Docker, Git, GitHub, AWS, Vercel
+- **DevOps:** Docker, Git, AWS, Vercel
 
 ### Currently Learning
 
-- Low-Level Design and System Design
-- Advanced RAG Architecture
-- Production Deployment and CI/CD
+System Design, Advanced RAG, LLM Evaluation, Observability and Production Deployment.
 
-### What I Build
+### Beyond Code
 
-- AI agents and automation systems
-- Retrieval-Augmented Generation applications
-- Scalable backend APIs
-- End-to-end AI-powered products
+Building WhimsyNest — an independent digital publishing brand.
 
-### Beyond Engineering
+**Open to GenAI and Backend Engineering Internships.**
 
-I also build and launch digital products, combining technology,
-- LLM Evaluation and Observability
-creativity, and entrepreneurship.
-
-Currently building WhimsyNest, an independent digital publishing brand.
-
-### Open to Opportunities
-
-I'm actively looking for internship opportunities in
-Generative AI, Backend Engineering, and AI Application Development.
-
-### Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/ashish-verma-3a5b13332/)
-- Email: ashish.verma96907@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ashish-verma-3a5b13332/) • [Email](mailto:ashish.verma96907@gmail.com)
