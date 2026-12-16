@@ -13,7 +13,7 @@ I build AI agents, RAG systems, backend APIs, and end-to-end applications.
 
 ### Currently Learning
 
-System Design, Advanced RAG, LLM Evaluation, Observability and Production Deployment.
+System Design , More about scalable AI Systems
 
 ### Beyond Code
 
